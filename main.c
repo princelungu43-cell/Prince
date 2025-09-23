@@ -1,12 +1,15 @@
+//prince lungu 202510127360
 
 
 #include <stdio.h>
 
+
 int main(){
+    
+    
     float length, widith, area;
     const float PI = 3.14;
     float radius, aRea;
-    float vRadius , height , volume;
     
     printf("ENTER LENGTH: ");
     scanf("%f", &length);
